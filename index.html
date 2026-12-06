@@ -39,6 +39,137 @@
         <a href="#about" id="nav-about">عنّي</a>
         <a href="#topics" id="nav-topics">مجالاتي</a>
         <a href="#videos" id="nav-videos">الفيديوهات</a>
+        <a href="#contact" id="nav-contact">تواصل</a>
+        <button class="language-button" id="language-button" type="button">English</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-eyebrow">محتوى تعليمي مبسّط وموثوق</p>
+          <h1>
+            <span id="hero-line1">أحوّل المعرفة إلى</span>
+            <span class="highlight" id="hero-line2">شرح بسيط ومفيد</span>
+          </h1>
+          <p class="lead" id="hero-lead">دروس قصيرة ومبسّطة في مادة العلوم بالإنجليزية لطلاب المرحلة الإعدادية، مع معلومات موثوقة في التحاليل الطبية والصحة والسلامة المهنية.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#videos" id="hero-cta1">شاهد الفيديوهات</a>
+            <a class="button secondary" href="#topics" id="hero-cta2">استكشف المجالات</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <figure class="hero-figure">
+            <img id="hero-image" src="hero.jpg" alt="Sunlight educational illustration" loading="eager">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="section-label" id="about-label">من أنا</p>
+          <h2 id="about-title">تعليم أوضح. وعي أكبر. أثر أقوى.</h2>
+        </div>
+        <div>
+          <p class="section-copy" id="about-copy">أنا أخصائية تحاليل طبية ومعلمة مادة العلوم للمرحلة الإعدادية. أقدّم محتوى تعليميًا قصيرًا ومبسّطًا يساعد الطلاب على فهم العلوم بالإنجليزية بسهولة.</p>
+          <p class="owner-line" id="owner-line">أخصائية تحاليل طبية ومعلمة مادة العلوم للمرحلة الإعدادية</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section topics-section" id="topics">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label" id="topics-label">مجالات المحتوى</p>
+          <h2 id="topics-title">ماذا أقدّم؟</h2>
+        </div>
+        <div class="topic-grid" id="topic-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-heading videos-heading">
+          <div>
+            <p class="section-label" id="videos-label">المحتوى المرئي</p>
+            <h2 id="videos-title">تعلّم في دقائق</h2>
+          </div>
+          <span class="coming-soon" id="videos-badge">قريبًا</span>
+        </div>
+        <div class="video-grid" id="video-grid"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label" id="contact-label">تواصل معي</p>
+          <h2 id="contact-title">تابعيني أو كلّميني</h2>
+        </div>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <strong id="footer-name">Sunlight</strong>
+        <p id="footer-tagline">تعليم • توعية • صحة مهنية</p>
+      </div>
+      <p class="footer-right">© <span id="year"></span> <span id="footer-name-en">Sunlight</span></p>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sunlight | نور الشمس — منصة تعليمية لمادة العلوم بالإنجليزية والتحاليل الطبية والصحة المهنية">
+  <title>Sunlight | نور الشمس</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Sunlight home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="26" height="26" role="img">
+            <circle cx="24" cy="24" r="9" fill="#ffffff"/>
+            <g stroke="#ffffff" stroke-width="3" stroke-linecap="round">
+              <line x1="24" y1="3" x2="24" y2="10"/>
+              <line x1="24" y1="38" x2="24" y2="45"/>
+              <line x1="3" y1="24" x2="10" y2="24"/>
+              <line x1="38" y1="24" x2="45" y2="24"/>
+              <line x1="9" y1="9" x2="14" y2="14"/>
+              <line x1="34" y1="34" x2="39" y2="39"/>
+              <line x1="39" y1="9" x2="34" y2="14"/>
+              <line x1="14" y1="34" x2="9" y2="39"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="brand-name">Sunlight</strong>
+          <small id="brand-sub">منصة تعليم العلوم</small>
+        </span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about" id="nav-about">عنّي</a>
+        <a href="#topics" id="nav-topics">مجالاتي</a>
+        <a href="#videos" id="nav-videos">الفيديوهات</a>
         <button class="language-button" id="language-button" type="button">English</button>
       </div>
     </nav>
