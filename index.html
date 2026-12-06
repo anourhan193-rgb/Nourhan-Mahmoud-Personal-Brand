@@ -3,25 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nourhan Mahmoud - educational science, medical laboratory, and hospital safety content">
-  <title>نورهان محمود | Nourhan Mahmoud</title>
+  <meta name="description" content="Sunlight | نور الشمس — منصة تعليمية لمادة العلوم بالإنجليزية والتحاليل الطبية والصحة المهنية">
+  <title>Sunlight | نور الشمس</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Nourhan Mahmoud home">
-        <span class="brand-mark">NM</span>
-        <span>
-          <strong data-ar="نورهان محمود" data-en="Nourhan Mahmoud">نورهان محمود</strong>
-          <small data-ar="تعليم وتوعية طبية" data-en="Education & Health Awareness">تعليم وتوعية طبية</small>
+      <a class="brand" href="#top" aria-label="Sunlight home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="26" height="26" role="img">
+            <circle cx="24" cy="24" r="9" fill="#ffffff"/>
+            <g stroke="#ffffff" stroke-width="3" stroke-linecap="round">
+              <line x1="24" y1="3" x2="24" y2="10"/>
+              <line x1="24" y1="38" x2="24" y2="45"/>
+              <line x1="3" y1="24" x2="10" y2="24"/>
+              <line x1="38" y1="24" x2="45" y2="24"/>
+              <line x1="9" y1="9" x2="14" y2="14"/>
+              <line x1="34" y1="34" x2="39" y2="39"/>
+              <line x1="39" y1="9" x2="34" y2="14"/>
+              <line x1="14" y1="34" x2="9" y2="39"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="brand-name">Sunlight</strong>
+          <small id="brand-sub">منصة تعليم العلوم</small>
         </span>
       </a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">☰</button>
       <div class="nav-links" id="nav-links">
-        <a href="#about" data-ar="عنّي" data-en="About">عنّي</a>
-        <a href="#topics" data-ar="مجالاتي" data-en="Topics">مجالاتي</a>
-        <a href="#videos" data-ar="الفيديوهات" data-en="Videos">الفيديوهات</a>
+        <a href="#about" id="nav-about">عنّي</a>
+        <a href="#topics" id="nav-topics">مجالاتي</a>
+        <a href="#videos" id="nav-videos">الفيديوهات</a>
         <button class="language-button" id="language-button" type="button">English</button>
       </div>
     </nav>
@@ -31,25 +48,22 @@
     <section class="hero">
       <div class="hero-grid container">
         <div class="hero-copy">
-          <p class="eyebrow" data-ar="محتوى تعليمي مبسط وموثوق" data-en="Clear, trustworthy educational content">محتوى تعليمي مبسط وموثوق</p>
+          <p class="eyebrow" id="hero-eyebrow">محتوى تعليمي مبسّط وموثوق</p>
           <h1>
-            <span data-ar="أحوّل المعرفة إلى" data-en="Making knowledge">أحوّل المعرفة إلى</span>
-            <span class="highlight" data-ar="شرح بسيط ومفيد" data-en="simple and useful">شرح بسيط ومفيد</span>
+            <span id="hero-line1">أحوّل المعرفة إلى</span>
+            <span class="highlight" id="hero-line2">شرح بسيط ومفيد</span>
           </h1>
-          <p class="lead" data-ar="دروس ومختصات تعليمية قصيرة في العلوم بالإنجليزية، والتحاليل الطبية، والسلامة والصحة المهنية داخل المستشفيات." data-en="Short educational lessons in English science, medical laboratory sciences, and hospital occupational health and safety.">دروس ومختصات تعليمية قصيرة في العلوم بالإنجليزية، والتحاليل الطبية، والسلامة والصحة المهنية داخل المستشفيات.</p>
+          <p class="lead" id="hero-lead">دروس قصيرة ومبسّطة في مادة العلوم بالإنجليزية لطلاب المرحلة الإعدادية، مع معلومات موثوقة في التحاليل الطبية والصحة والسلامة المهنية.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#videos" data-ar="شاهد الفيديوهات" data-en="Watch videos">شاهد الفيديوهات</a>
-            <a class="button secondary" href="#topics" data-ar="استكشف مجالاتي" data-en="Explore topics">استكشف مجالاتي</a>
+            <a class="button primary" href="#videos" id="hero-cta1">شاهد الفيديوهات</a>
+            <a class="button secondary" href="#topics" id="hero-cta2">استكشف المجالات</a>
           </div>
         </div>
-        <div class="hero-art" aria-label="Educational profile illustration">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="profile-card">
-            <span class="initials">NM</span>
-            <p data-ar="نورهان محمود" data-en="Nourhan Mahmoud">نورهان محمود</p>
-            <small data-ar="Educator & Health Educator" data-en="Educator & Health Educator">Educator & Health Educator</small>
-          </div>
+        <div class="hero-art">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <figure class="hero-figure">
+            <img id="hero-image" src="assets/hero.jpg" alt="Sunlight educational illustration" loading="eager">
+          </figure>
         </div>
       </div>
     </section>
@@ -57,39 +71,23 @@
     <section class="section" id="about">
       <div class="container two-column">
         <div>
-          <p class="section-label" data-ar="من أنا" data-en="About me">من أنا</p>
-          <h2 data-ar="تعليم أوضح. وعي أكبر. أثر أقوى." data-en="Clearer learning. Greater awareness. Stronger impact.">تعليم أوضح. وعي أكبر. أثر أقوى.</h2>
+          <p class="section-label" id="about-label">من أنا</p>
+          <h2 id="about-title">تعليم أوضح. وعي أكبر. أثر أقوى.</h2>
         </div>
-        <p class="section-copy" data-ar="أقدّم محتوى تعليميًا قصيرًا ومبسطًا يساعد المتعلمين والمهنيين على فهم المعلومات العلمية والطبية بسهولة، مع تركيز خاص على اللغة الإنجليزية والممارسات الآمنة في بيئات الرعاية الصحية." data-en="I create concise, simplified educational content that helps learners and professionals understand scientific and medical information, with a focus on English science and safe practices in healthcare environments.">أقدّم محتوى تعليميًا قصيرًا ومبسطًا يساعد المتعلمين والمهنيين على فهم المعلومات العلمية والطبية بسهولة، مع تركيز خاص على اللغة الإنجليزية والممارسات الآمنة في بيئات الرعاية الصحية.</p>
+        <div>
+          <p class="section-copy" id="about-copy">أنا أخصائية تحاليل طبية ومعلمة مادة العلوم للمرحلة الإعدادية. أقدّم محتوى تعليميًا قصيرًا ومبسّطًا يساعد الطلاب على فهم العلوم بالإنجليزية بسهولة.</p>
+          <p class="owner-line" id="owner-line">أخصائية تحاليل طبية ومعلمة مادة العلوم للمرحلة الإعدادية</p>
+        </div>
       </div>
     </section>
 
     <section class="section topics-section" id="topics">
       <div class="container">
         <div class="section-heading">
-          <p class="section-label" data-ar="مجالات المحتوى" data-en="Content areas">مجالات المحتوى</p>
-          <h2 data-ar="ماذا أقدّم؟" data-en="What I create">ماذا أقدّم؟</h2>
+          <p class="section-label" id="topics-label">مجالات المحتوى</p>
+          <h2 id="topics-title">ماذا أقدّم؟</h2>
         </div>
-        <div class="topic-grid">
-          <article class="topic-card">
-            <span class="topic-number">01</span>
-            <div class="topic-icon">A</div>
-            <h3 data-ar="العلوم بالإنجليزية" data-en="Science in English">العلوم بالإنجليزية</h3>
-            <p data-ar="شرح مبسط لمفاهيم العلوم بلغة واضحة وسهلة." data-en="Simple explanations of science concepts in clear language.">شرح مبسط لمفاهيم العلوم بلغة واضحة وسهلة.</p>
-          </article>
-          <article class="topic-card">
-            <span class="topic-number">02</span>
-            <div class="topic-icon">+</div>
-            <h3 data-ar="التحاليل الطبية" data-en="Medical Laboratory">التحاليل الطبية</h3>
-            <p data-ar="معلومات مبسطة عن التحاليل والمصطلحات الطبية." data-en="Simplified explanations of tests and medical terms.">معلومات مبسطة عن التحاليل والمصطلحات الطبية.</p>
-          </article>
-          <article class="topic-card">
-            <span class="topic-number">03</span>
-            <div class="topic-icon">✓</div>
-            <h3 data-ar="الصحة والسلامة المهنية" data-en="Occupational Health & Safety">الصحة والسلامة المهنية</h3>
-            <p data-ar="إرشادات عملية لبيئة عمل صحية وآمنة في المستشفيات." data-en="Practical guidance for safe hospital workplaces.">إرشادات عملية لبيئة عمل صحية وآمنة في المستشفيات.</p>
-          </article>
-        </div>
+        <div class="topic-grid" id="topic-grid"></div>
       </div>
     </section>
 
@@ -97,28 +95,12 @@
       <div class="container">
         <div class="section-heading videos-heading">
           <div>
-            <p class="section-label" data-ar="المحتوى المرئي" data-en="Video content">المحتوى المرئي</p>
-            <h2 data-ar="تعلم في دقائق" data-en="Learn in minutes">تعلم في دقائق</h2>
+            <p class="section-label" id="videos-label">المحتوى المرئي</p>
+            <h2 id="videos-title">تعلّم في دقائق</h2>
           </div>
-          <span class="coming-soon" data-ar="قريبًا" data-en="Coming soon">قريبًا</span>
+          <span class="coming-soon" id="videos-badge">قريبًا</span>
         </div>
-        <div class="video-grid">
-          <article class="video-card">
-            <div class="video-placeholder"><span>▶</span></div>
-            <p data-ar="فيديو تعليمي" data-en="Educational video">فيديو تعليمي</p>
-            <h3 data-ar="مفهوم علمي بسيط" data-en="A Simple Science Concept">مفهوم علمي بسيط</h3>
-          </article>
-          <article class="video-card">
-            <div class="video-placeholder"><span>▶</span></div>
-            <p data-ar="فيديو تعليمي" data-en="Educational video">فيديو تعليمي</p>
-            <h3 data-ar="شرح تحليل طبي" data-en="Understanding a Medical Test">شرح تحليل طبي</h3>
-          </article>
-          <article class="video-card">
-            <div class="video-placeholder"><span>▶</span></div>
-            <p data-ar="فيديو تعليمي" data-en="Educational video">فيديو تعليمي</p>
-            <h3 data-ar="السلامة في المستشفى" data-en="Safety in the Hospital">السلامة في المستشفى</h3>
-          </article>
-        </div>
+        <div class="video-grid" id="video-grid"></div>
       </div>
     </section>
   </main>
@@ -126,13 +108,14 @@
   <footer>
     <div class="container footer-content">
       <div>
-        <strong data-ar="نورهان محمود" data-en="Nourhan Mahmoud">نورهان محمود</strong>
-        <p data-ar="تعليم • توعية • صحة مهنية" data-en="Education • Awareness • Occupational Health">تعليم • توعية • صحة مهنية</p>
+        <strong id="footer-name">Sunlight</strong>
+        <p id="footer-tagline">تعليم • توعية • صحة مهنية</p>
       </div>
-      <p>© <span id="year"></span> Nourhan Mahmoud</p>
+      <p class="footer-right">© <span id="year"></span> <span id="footer-name-en">Sunlight</span></p>
     </div>
   </footer>
 
+  <script src="content.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
