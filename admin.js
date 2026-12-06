@@ -60,7 +60,7 @@
         { path: 'hero.lead', label: 'النص الوصفي', i18n: true, type: 'textarea' },
         { path: 'hero.ctaPrimary', label: 'الزر الأساسي', i18n: true },
         { path: 'hero.ctaSecondary', label: 'الزر الثانوي', i18n: true },
-        { path: 'hero.image', label: 'مسار صورة الهيرو', hint: 'مثال: assets/hero.jpg' },
+        { path: 'hero.image', label: 'مسار صورة الهيرو', hint: 'مثال: hero.jpg' },
         { path: 'hero.roleLine', label: 'السطر المهني', i18n: true, type: 'textarea' }
       ]
     },
@@ -82,7 +82,7 @@
         path: 'topics.items',
         label: 'مجال',
         fields: [
-          { path: 'image', label: 'مسار الصورة', hint: 'assets/... أو رابط صورة' },
+          { path: 'image', label: 'مسار الصورة', hint: 'مثال: topic-science.jpg أو رابط صورة' },
           { path: 'title', label: 'العنوان', i18n: true },
           { path: 'desc', label: 'الوصف', i18n: true, type: 'textarea' }
         ]
