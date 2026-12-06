@@ -48,7 +48,8 @@
       fields: [
         { path: 'nav.about', label: 'رابط: عنّي', i18n: true },
         { path: 'nav.topics', label: 'رابط: المجالات', i18n: true },
-        { path: 'nav.videos', label: 'رابط: الفيديوهات', i18n: true }
+        { path: 'nav.videos', label: 'رابط: الفيديوهات', i18n: true },
+        { path: 'nav.contact', label: 'رابط: تواصل', i18n: true }
       ]
     },
     {
@@ -102,6 +103,22 @@
           { path: 'youtube', label: 'رابط أو معرّف يوتيوب', hint: 'https://youtu.be/xxxxx أو المعرّف' },
           { path: 'category', label: 'التصنيف', i18n: true },
           { path: 'title', label: 'العنوان', i18n: true }
+        ]
+      }
+    },
+    {
+      section: 'قسم التواصل وروابط الصفحات',
+      fields: [
+        { path: 'contact.label', label: 'العنوان الصغير', i18n: true },
+        { path: 'contact.title', label: 'العنوان', i18n: true }
+      ],
+      list: {
+        path: 'contact.items',
+        label: 'رابط',
+        fields: [
+          { path: 'type', label: 'النوع (الأيقونة)', hint: 'whatsapp / facebook / youtube / instagram / telegram / tiktok / email / link' },
+          { path: 'label', label: 'اسم الرابط', i18n: true },
+          { path: 'url', label: 'الرابط (URL)', hint: 'مثال: https://wa.me/201012345678 أو mailto:name@mail.com' }
         ]
       }
     },
