@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sunlight — لوحة التحكم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root { --sun:#f5a524; --sun-deep:#e8830c; --ink:#1b2a3a; --muted:#5b6b7a; --line:#eadfce; --cream:#fff9ef; --white:#fff; --danger:#d64545; --ok:#1f9d5b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Cairo","Segoe UI",Tahoma,sans-serif; color:var(--ink); background:#f6f7f9; line-height:1.7; }
+    .wrap { width:min(1000px, calc(100% - 32px)); margin-inline:auto; }
+    header.top { background:linear-gradient(120deg,var(--sun),var(--sun-deep)); color:#fff; padding:22px 0; }
+    header.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    header.top h1 { margin:0; font-size:1.35rem; }
+    header.top p { margin:2px 0 0; opacity:.92; font-size:.85rem; }
+    .top-actions { display:flex; gap:10px; flex-wrap:wrap; }
+    .btn { border:1px solid transparent; border-radius:12px; padding:10px 18px; font:inherit; font-weight:800; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:6px; }
+    .btn.primary { background:#fff; color:var(--sun-deep); }
+    .btn.ghost { background:rgba(255,255,255,.15); color:#fff; border-color:rgba(255,255,255,.5); }
+    .btn.save { background:var(--ok); color:#fff; }
+    .btn.danger { background:#fbe9e9; color:var(--danger); border-color:#f3c9c9; padding:6px 12px; font-weight:700; }
+    .btn.add { background:var(--cream); color:var(--sun-deep); border-color:var(--line); }
+    main { padding:26px 0 90px; }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:18px; padding:22px; margin-bottom:20px; box-shadow:0 8px 24px rgba(27,42,58,.05); }
+    .card h2 { margin:0 0 4px; font-size:1.15rem; }
+    .card .hint { color:var(--muted); font-size:.85rem; margin:0 0 16px; }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .field { margin-bottom:14px; }
+    .field label { display:block; font-weight:700; font-size:.88rem; margin-bottom:6px; }
+    .field .sub { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .field .sub span { display:block; font-size:.72rem; color:var(--muted); margin-bottom:2px; }
+    input[type=text], input[type=password], textarea { width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:10px; font:inherit; background:#fdfcf9; }
+    input:focus, textarea:focus { outline:2px solid rgba(245,165,36,.35); border-color:var(--sun); }
+    textarea { resize:vertical; min-height:80px; }
+    .item-card { border:1px dashed var(--line); border-radius:14px; padding:14px; margin-bottom:12px; background:var(--cream); }
+    .item-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; }
+    .sticky-bar { position:fixed; inset-inline:0; bottom:0; background:rgba(255,255,255,.96); border-top:1px solid var(--line); backdrop-filter:blur(8px); padding:12px 0; }
+    .sticky-bar .wrap { display:flex; align-items:center; justify-content:space-between; gap:14px; }
+    #status { font-weight:700; font-size:.9rem; }
+    #status.ok { color:var(--ok); } #status.err { color:var(--danger); }
+    .note { background:#fff7e6; border:1px solid #ffe0a3; border-radius:12px; padding:12px 14px; font-size:.85rem; color:#8a6100; }
+    code { background:#eef1f4; padding:2px 6px; border-radius:6px; }
+    @media (max-width:720px){ .grid2,.field .sub{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div>
+        <h1>☀️ Sunlight — لوحة التحكم</h1>
+        <p>أضيفي وعدّلي كل محتوى الموقع، ثم اضغطي «حفظ ونشر» ليتحدّث الموقع تلقائيًا.</p>
+      </div>
+      <div class="top-actions">
+        <a class="btn ghost" href="index.html" target="_blank" rel="noopener">معاينة الموقع</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>ربط الحساب (GitHub)</h2>
+      <p class="hint">بيانات مجانية بالكامل، تُحفظ على جهازك فقط ولا تُرسل لأي جهة غير GitHub.</p>
+      <div class="note">
+        أنشئي توكن مجاني من GitHub: <code>Settings → Developer settings → Personal access tokens → Fine-grained tokens</code>،
+        وامنحيه صلاحية <b>Contents: Read and write</b> على هذا المستودع فقط. الصقه هنا ثم اضغطي «حفظ الإعدادات».
+      </div>
+      <div class="grid2" style="margin-top:14px">
+        <div class="field"><label>اسم المستخدم (owner)</label><input type="text" id="cfg-owner" placeholder="anourhan193-rgb"></div>
+        <div class="field"><label>اسم المستودع (repo)</label><input type="text" id="cfg-repo" placeholder="Nourhan-Mahmoud-Personal-Brand"></div>
+        <div class="field"><label>الفرع (branch)</label><input type="text" id="cfg-branch" placeholder="main"></div>
+        <div class="field"><label>مسار ملف المحتوى</label><input type="text" id="cfg-path" placeholder="content.js"></div>
+      </div>
+      <div class="field"><label>GitHub Token</label><input type="password" id="cfg-token" placeholder="github_pat_... أو ghp_..."></div>
+      <button class="btn primary" id="save-config" style="background:var(--sun);color:#fff">حفظ الإعدادات</button>
+    </section>
+
+    <div id="content-form"></div>
+  </main>
+
+  <div class="sticky-bar">
+    <div class="wrap">
+      <div id="status">جاهز للتعديل ✍️</div>
+      <button class="btn save" id="publish">💾 حفظ ونشر على الموقع</button>
+    </div>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
