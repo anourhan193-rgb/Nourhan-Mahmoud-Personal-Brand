@@ -12,7 +12,8 @@ window.SITE_CONTENT = {
   "nav": {
     "about": { "ar": "عنّي", "en": "About" },
     "topics": { "ar": "مجالاتي", "en": "Topics" },
-    "videos": { "ar": "الفيديوهات", "en": "Videos" }
+    "videos": { "ar": "الفيديوهات", "en": "Videos" },
+    "contact": { "ar": "تواصل", "en": "Contact" }
   },
   "hero": {
     "eyebrow": { "ar": "محتوى تعليمي مبسّط وموثوق", "en": "Clear, trustworthy educational content" },
@@ -94,6 +95,18 @@ window.SITE_CONTENT = {
         "category": { "ar": "الصحة والسلامة المهنية", "en": "Occupational Safety" },
         "title": { "ar": "السلامة في المستشفى", "en": "Safety in the Hospital" }
       }
+    ]
+  },
+  "contact": {
+    "label": { "ar": "تواصل معي", "en": "Get in touch" },
+    "title": { "ar": "تابعيني أو كلّميني", "en": "Follow or contact me" },
+    "items": [
+      { "id": "whatsapp", "type": "whatsapp", "label": { "ar": "واتساب", "en": "WhatsApp" }, "url": "" },
+      { "id": "youtube", "type": "youtube", "label": { "ar": "يوتيوب", "en": "YouTube" }, "url": "" },
+      { "id": "facebook", "type": "facebook", "label": { "ar": "فيسبوك", "en": "Facebook" }, "url": "" },
+      { "id": "instagram", "type": "instagram", "label": { "ar": "إنستجرام", "en": "Instagram" }, "url": "" },
+      { "id": "telegram", "type": "telegram", "label": { "ar": "تيليجرام", "en": "Telegram" }, "url": "" },
+      { "id": "email", "type": "email", "label": { "ar": "البريد الإلكتروني", "en": "Email" }, "url": "" }
     ]
   },
   "footer": {
