@@ -24,7 +24,7 @@ window.SITE_CONTENT = {
     },
     "ctaPrimary": { "ar": "شاهد الفيديوهات", "en": "Watch videos" },
     "ctaSecondary": { "ar": "استكشف المجالات", "en": "Explore topics" },
-    "image": "assets/hero.jpg",
+    "image": "hero.jpg",
     "roleLine": {
       "ar": "أخصائية تحاليل طبية ومعلمة مادة العلوم للمرحلة الإعدادية",
       "en": "Medical Laboratory Specialist & Preparatory-Stage Science Teacher"
@@ -44,7 +44,7 @@ window.SITE_CONTENT = {
     "items": [
       {
         "id": "science",
-        "image": "assets/topic-science.jpg",
+        "image": "topic-science.jpg",
         "title": { "ar": "العلوم بالإنجليزية", "en": "Science in English" },
         "desc": {
           "ar": "شرح مبسّط لمفاهيم العلوم باللغة الإنجليزية، مع أمثلة وتلخيصات سهلة الحفظ.",
@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       },
       {
         "id": "lab",
-        "image": "assets/topic-lab.jpg",
+        "image": "topic-lab.jpg",
         "title": { "ar": "التحاليل الطبية", "en": "Medical Laboratory" },
         "desc": {
           "ar": "معلومات مبسّطة عن التحاليل الطبية والمصطلحات المخبرية ودلالة النتائج.",
@@ -62,7 +62,7 @@ window.SITE_CONTENT = {
       },
       {
         "id": "safety",
-        "image": "assets/topic-safety.jpg",
+        "image": "topic-safety.jpg",
         "title": { "ar": "الصحة والسلامة المهنية", "en": "Occupational Health & Safety" },
         "desc": {
           "ar": "إرشادات عملية لبيئة عمل آمنة وصحية داخل المستشفيات والمعامل.",
